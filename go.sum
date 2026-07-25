@@ -3,6 +3,8 @@ github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSs
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 h1:5RVFMOWjMyRy8cARdy79nAmgYw3hK/4HUq48LQ6Wwqo=
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1/go.mod h1:ZXNYxsqcloTdSy/rNShjYzMhyjf0LaoftYK0p+A3h40=
+github.com/dlclark/regexp2 v1.11.0 h1:G/nrcoOa7ZXlpoa/91N3X7mM3r8eIlMBBJZvsz/mxKI=
+github.com/dlclark/regexp2 v1.11.0/go.mod h1:DHkYz0B9wPfa6wondMfaivmHpzrQ3v9q8cnmRbL6yW8=
 github.com/fxamacker/cbor/v2 v2.3.0/go.mod h1:TA1xS00nchWmaBnEIxPSE5oHLuJBAVvqrtAnWBwBCVo=
 github.com/fxamacker/cbor/v2 v2.9.0 h1:NpKPmjDBgUfBms6tr6JZkTHtfFGcMKsw3eGcmD/sapM=
 github.com/fxamacker/cbor/v2 v2.9.0/go.mod h1:vM4b+DJCtHn+zz7h3FFp/hDAI9WNWCsZj23V5ytsSxQ=
@@ -45,6 +47,8 @@ github.com/lestrrat-go/option/v2 v2.0.0 h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLO
 github.com/lestrrat-go/option/v2 v2.0.0/go.mod h1:oSySsmzMoR0iRzCDCaUfsCzxQHUEuhOViQObyy7S6Vg=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
+github.com/santhosh-tekuri/jsonschema/v6 v6.0.2 h1:KRzFb2m7YtdldCEkzs6KqmJw4nqEVZGK7IN2kJkjTuQ=
+github.com/santhosh-tekuri/jsonschema/v6 v6.0.2/go.mod h1:JXeL+ps8p7/KNMjDQk3TCwPpBy0wYklyWTfbkIzdIFU=
 github.com/segmentio/asm v1.2.1 h1:DTNbBqs57ioxAD4PrArqftgypG4/qNpXoJx8TVXxPR0=
 github.com/segmentio/asm v1.2.1/go.mod h1:BqMnlJP91P8d+4ibuonYZw9mfnzI9HfxselHZr5aAcs=
 github.com/spf13/afero v1.15.0 h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=
@@ -73,6 +77,8 @@ github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320 h1:AIeNSJTy+nab
 github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320/go.mod h1:PYGaGDvfZdgzCWZodC+oRl8k/6mI41zi426B7M9ZEaE=
 github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee h1:ng4PJKTZIjuipoNtFkl/PZwa7L7rwW32Quzk8pDghFo=
 github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee/go.mod h1:BHNY/MG8hSDFsDiPMfJLwq6OWfw4k9kFg7W6qAEXz4E=
+github.com/veraison/sev-snp-measure-go v0.0.0-20261228221532-5b3b013ec3d3 h1:8DFqbwypGonjyg1mHrlcZNbBXg+k0QmyUgMPZo8PBwM=
+github.com/veraison/sev-snp-measure-go v0.0.0-20261228221532-5b3b013ec3d3/go.mod h1:ESRzk1ZEQG/jhU2qdGR4V/340qBELhWH8e9Lo8pIeGY=
 github.com/veraison/swid v1.1.1-0.20261103161241-f3ade3481f31 h1:XjxhscYzZ6dIoPRoyoR/2HTAf9zjFt9n6CUqLti+t40=
 github.com/veraison/swid v1.1.1-0.20261103161241-f3ade3481f31/go.mod h1:d5jt76uMNbTfQ+f2qU4Lt8RvWOTsv6PFgstIM1QdMH0=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=

@@ -15,9 +15,11 @@ require (
 require (
 	github.com/google/go-sev-guest v0.15.0
 	github.com/lestrrat-go/jwx/v2 v2.0.21
+	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2
 	github.com/veraison/ccatoken v1.4.1-0.20261215114408-98e4b3fe6e16
 	github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320
 	github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee
+	github.com/veraison/sev-snp-measure-go v0.0.0-20261228221532-5b3b013ec3d3
 )
 
 require (
