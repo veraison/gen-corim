@@ -1,0 +1,17 @@
+# Additions to the shared configuration of veraison/ci, merged into
+# .golangci.yml by its scripts/sync-config.py.
+linters:
+  enable:
+    - funlen
+  settings:
+    funlen:
+      lines: 100
+      statements: 50
+    govet:
+      enable:
+        - shadow
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters:
+          - funlen
