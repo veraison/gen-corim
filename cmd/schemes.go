@@ -5,10 +5,12 @@ package cmd
 
 import (
 	"github.com/veraison/gen-corim/scheme"
+	"github.com/veraison/gen-corim/schemes/cca"
 	"github.com/veraison/gen-corim/schemes/psa"
 )
 
 // DefaultSchemes lists the supported attestation schemes.
 var DefaultSchemes = []scheme.Factory{
 	psa.New,
+	cca.New,
 }

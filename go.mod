@@ -14,6 +14,7 @@ require (
 
 require (
 	github.com/lestrrat-go/jwx/v2 v2.0.21
+	github.com/veraison/ccatoken v1.4.1-0.20261215114408-98e4b3fe6e16
 	github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320
 	github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee
 )
