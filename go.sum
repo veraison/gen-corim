@@ -61,6 +61,8 @@ github.com/veraison/eat v0.0.0-20261203105358-a84f80a6803d h1:y8EXLRSLSXWt/UFChV
 github.com/veraison/eat v0.0.0-20261203105358-a84f80a6803d/go.mod h1:0ElFoorV8zS9DWKwjFL4jT/srJdavqj+SM5VasBVULA=
 github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320 h1:AIeNSJTy+nabK55SnvZSzqzAMInGpImbFBx/EmfEWHI=
 github.com/veraison/go-cose v1.3.1-0.20261221144521-ba19c2b0b320/go.mod h1:PYGaGDvfZdgzCWZodC+oRl8k/6mI41zi426B7M9ZEaE=
+github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee h1:ng4PJKTZIjuipoNtFkl/PZwa7L7rwW32Quzk8pDghFo=
+github.com/veraison/psatoken v1.2.1-0.20261214153159-7a688cfa35ee/go.mod h1:BHNY/MG8hSDFsDiPMfJLwq6OWfw4k9kFg7W6qAEXz4E=
 github.com/veraison/swid v1.1.1-0.20261103161241-f3ade3481f31 h1:XjxhscYzZ6dIoPRoyoR/2HTAf9zjFt9n6CUqLti+t40=
 github.com/veraison/swid v1.1.1-0.20261103161241-f3ade3481f31/go.mod h1:d5jt76uMNbTfQ+f2qU4Lt8RvWOTsv6PFgstIM1QdMH0=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=
