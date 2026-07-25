@@ -31,6 +31,10 @@ func Test_DefaultSchemes_reproduce_the_goldens(t *testing.T) {
 			args:    []string{data + "cca/tf-rmm/cca_token.cbor", "--key=" + data + "cca/tf-rmm/cca_platform.pub"},
 			goldens: []string{"cca-platform-endorsements.cbor", "cca-realm-endorsements.cbor"},
 		},
+		"snp": {
+			args:    []string{data + "snp/report.bin", "--skip-verify"},
+			goldens: []string{"snp-endorsements.cbor"},
+		},
 	} {
 		t.Run(name, func(t *testing.T) {
 			out := t.TempDir()
