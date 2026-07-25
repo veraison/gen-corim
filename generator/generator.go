@@ -41,7 +41,7 @@ func New(fs afero.Fs, opts *Options, name string) (*Generator, error) {
 		return nil, err
 	}
 
-	tmpl, err := loadTemplates(fs, opts.TemplateDir)
+	tmpl, err := loadTemplates(fs, opts.TemplateDir, opts.SigningKey != "")
 	if err != nil {
 		return nil, err
 	}
@@ -219,6 +219,10 @@ func (o *Generator) assemble(payload *scheme.Payload) (*corim.UnsignedCorim, err
 }
 
 func (o *Generator) encode(uc *corim.UnsignedCorim) ([]byte, error) {
+	if o.opts.SigningKey != "" {
+		return o.sign(uc)
+	}
+
 	if o.opts.Format == FormatJSON {
 		data, err := uc.ToJSON()
 		if err != nil {

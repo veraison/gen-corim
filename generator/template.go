@@ -17,14 +17,17 @@ import (
 const (
 	CorimTemplateName = "corim-template.json"
 	ComidTemplateName = "comid-template.json"
+	MetaTemplateName  = "meta-template.json"
 )
 
 type templates struct {
 	corim []byte
 	comid []byte
+	meta  []byte
 }
 
-func loadTemplates(fs afero.Fs, dir string) (*templates, error) {
+// The meta template is only required, and only read, when the CoRIM is signed.
+func loadTemplates(fs afero.Fs, dir string, needMeta bool) (*templates, error) {
 	var (
 		t   templates
 		err error
@@ -36,6 +39,12 @@ func loadTemplates(fs afero.Fs, dir string) (*templates, error) {
 
 	if t.comid, err = readTemplate(fs, dir, ComidTemplateName); err != nil {
 		return nil, err
+	}
+
+	if needMeta {
+		if t.meta, err = readTemplate(fs, dir, MetaTemplateName); err != nil {
+			return nil, err
+		}
 	}
 
 	return &t, nil

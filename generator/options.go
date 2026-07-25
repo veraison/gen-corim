@@ -27,6 +27,15 @@ type Options struct {
 	// IDPrefix turns each generated id into the string of the prefix followed by
 	// the UUID.
 	IDPrefix string
+	// SigningKey is the path of the JWK that signs the CoRIM. Unset, the CoRIM
+	// is unsigned.
+	SigningKey string
+	// SigningCert is the path of the X.509 certificate of SigningKey. It is
+	// embedded in the signed CoRIM.
+	SigningCert string
+	// IntermediateCerts is the path of the certificates between SigningCert and
+	// a trust anchor. They are embedded after SigningCert.
+	IntermediateCerts string
 }
 
 // Valid returns an error if the supplied options are inconsistent.
@@ -38,6 +47,18 @@ func (o *Options) Valid() error {
 	if o.Format != FormatCBOR && o.Format != FormatJSON {
 		return fmt.Errorf("unsupported format %q, want %q or %q",
 			o.Format, FormatCBOR, FormatJSON)
+	}
+
+	if o.SigningKey != "" && o.Format == FormatJSON {
+		return fmt.Errorf("a signed CoRIM cannot be serialized as JSON")
+	}
+
+	if o.SigningCert != "" && o.SigningKey == "" {
+		return fmt.Errorf("a signing certificate is only meaningful with a signing key")
+	}
+
+	if o.IntermediateCerts != "" && o.SigningCert == "" {
+		return fmt.Errorf("intermediate certificates are only meaningful with a signing certificate")
 	}
 
 	return nil
